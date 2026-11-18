@@ -12,7 +12,7 @@ This repository preserves working Nura builds for the Poco F3 (codename **alioth
 
 ## Want a weekly build?
 - Grab the newest one from [here](https://github.com/Sucharek233/alioth-nightly-builds/actions)!
-- Don't have a GitHub account? Download from [here](https://nightly.link/Sucharek233/alioth-nightly-builds/workflows/build/main/xiaomi-alioth)
+- Don't have a GitHub account? Download from [here](https://nightly.link/Sucharek233/alioth-nightly-builds/workflows/build-new-pmaports/main/xiaomi-alioth-new-pmaports)
 - The workflow run in the repo releases builds **every Friday**
 
 ## Releases
@@ -21,9 +21,11 @@ This repository preserves working Nura builds for the Poco F3 (codename **alioth
 
 ### Builds index
 - Build date format: `YYYY-MM-DD`
+- Modem working from build `7`!
 
 | ID | | Build Date | Author                                        | Release                                                                                   | | Kernel Version   | DE                  | | Username | Password |
 | -- |-| ---------- | --------------------------------------------- | ----------------------------------------------------------------------------------------- |-| --------------   | ------------------- |-| -------- | -------- |
+| 7  | | 2026-11-06 | [rusyd4](https://github.com/rusyd4)* | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-11-18_0818065) | | `7.2.0`  | Phosh | | `ayu`    | `147147` |
 | 6  | | 2026-11-06 | [Ayushskull7](https://github.com/Ayushskull7)* | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-11-06_935d1cb) | | `6.15.1-sm8250`  | Phosh | | `ayu`    | `147147` |
 | 5  | | 2026-09-28 | [Ayushskull7](https://github.com/Ayushskull7)* | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-09-28_935d1cb) | | `6.15.1-sm8250`  | Phosh | | `ayu`    | `147147` |
 | 4  | | 2026-08-16 | [kuikuiqwo](https://github.com/kuikuiqwo) | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-08-16_b89c9ff) | | `6.15.1-sm8250`  | None | | `kui`    | `147147` |
