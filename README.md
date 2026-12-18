@@ -11,9 +11,14 @@ This repository preserves working Nura builds for the Poco F3 (codename **alioth
 - Everything is provided as is
 
 ## Want a weekly build?
-- Grab the newest one from [here](https://github.com/Sucharek233/alioth-nightly-builds/actions)!
-- Don't have a GitHub account? Download from [here](https://nightly.link/Sucharek233/alioth-nightly-builds/workflows/build-new-pmaports/main/xiaomi-alioth-new-pmaports)
-- The workflow run in the repo releases builds **every Friday**
+- Grab the newest one from here ([all workflow runs](https://github.com/Sucharek233/alioth-nightly-builds/actions)):
+  - [kernel 7.2.0](https://github.com/Sucharek233/alioth-nightly-builds/actions/workflows/build-7.2.0.yml) (latest)
+  - [kernel 7.3.0](https://github.com/Sucharek233/alioth-nightly-builds/actions/workflows/build-7.3.0.yml) (experimental)
+  - [kernel 6.15.1](https://github.com/Sucharek233/alioth-nightly-builds/actions/workflows/build-6.15.1.yml)
+- Don't have a GitHub account? Download from here:
+  - [kernel 7.2.0](https://nightly.link/Sucharek233/alioth-nightly-builds/workflows/build-7.2.0/main/xiaomi-alioth-7.2.0) (latest)
+  - [kernel 7.3.0](https://nightly.link/Sucharek233/alioth-nightly-builds/workflows/build-7.3.0/main/xiaomi-alioth-7.3.0) (experimental)
+- The workflow run in the [repo](https://github.com/Sucharek233/alioth-nightly-builds) releases `7.2.0` builds **every Friday**
 
 ## Releases
 - All preserved builds are available in the [Releases](https://github.com/Sucharek233/pmos-alioth-builds/releases) section
@@ -25,7 +30,7 @@ This repository preserves working Nura builds for the Poco F3 (codename **alioth
 
 | ID | | Build Date | Author                                        | Release                                                                                   | | Kernel Version   | DE                  | | Username | Password |
 | -- |-| ---------- | --------------------------------------------- | ----------------------------------------------------------------------------------------- |-| --------------   | ------------------- |-| -------- | -------- |
-| 7  | | 2026-11-06 | [rusyd4](https://github.com/rusyd4)* | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-11-18_0818065) | | `7.2.0`  | Phosh | | `ayu`    | `147147` |
+| 7  | | 2026-11-18 | [rusyd4](https://github.com/rusyd4)* | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-11-18_0818065) | | `7.2.0`  | Phosh | | `ayu`    | `147147` |
 | 6  | | 2026-11-06 | [Ayushskull7](https://github.com/Ayushskull7)* | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-11-06_935d1cb) | | `6.15.1-sm8250`  | Phosh | | `ayu`    | `147147` |
 | 5  | | 2026-09-28 | [Ayushskull7](https://github.com/Ayushskull7)* | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-09-28_935d1cb) | | `6.15.1-sm8250`  | Phosh | | `ayu`    | `147147` |
 | 4  | | 2026-08-16 | [kuikuiqwo](https://github.com/kuikuiqwo) | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-08-16_b89c9ff) | | `6.15.1-sm8250`  | None | | `kui`    | `147147` |
