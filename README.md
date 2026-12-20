@@ -30,6 +30,7 @@ This repository preserves working Nura builds for the Poco F3 (codename **alioth
 
 | ID | | Build Date | Author                                        | Release                                                                                   | | Kernel Version   | DE                  | | Username | Password |
 | -- |-| ---------- | --------------------------------------------- | ----------------------------------------------------------------------------------------- |-| --------------   | ------------------- |-| -------- | -------- |
+| 8  | | 2026-12-18 | [rusyd4](https://github.com/rusyd4)* | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-12-18_d8b3659) | | `7.2.0`  | Phosh | | `ayu`    | `147147` |
 | 7  | | 2026-11-18 | [rusyd4](https://github.com/rusyd4)* | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-11-18_0818065) | | `7.2.0`  | Phosh | | `ayu`    | `147147` |
 | 6  | | 2026-11-06 | [Ayushskull7](https://github.com/Ayushskull7)* | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-11-06_935d1cb) | | `6.15.1-sm8250`  | Phosh | | `ayu`    | `147147` |
 | 5  | | 2026-09-28 | [Ayushskull7](https://github.com/Ayushskull7)* | [Link](https://github.com/Sucharek233/pmos-alioth-builds/releases/tag/2026-09-28_935d1cb) | | `6.15.1-sm8250`  | Phosh | | `ayu`    | `147147` |
